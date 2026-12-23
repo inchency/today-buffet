@@ -1,5 +1,8 @@
 'use strict';
 let currentData = null;
+let historyDays = {};
+let historyVersion = null;
+let selectedDate = '';
 const previewMode = new URLSearchParams(location.search).get('preview') === 'yesterday';
 function yesterdayDate() {
   const today = new Date(`${kstDate()}T12:00:00+09:00`);
@@ -7,6 +10,7 @@ function yesterdayDate() {
   return today.toISOString().slice(0, 10);
 }
 function displayRestaurants() {
+  if (selectedDate) return (historyDays[selectedDate] || []).map(r => ({ ...r, is_past: true }));
   return currentData.restaurants.map(r => {
     const previous = r.previous_menu;
     if (previewMode && !isReady(r) && currentData.date === kstDate() && previous?.menu_date === yesterdayDate())
@@ -14,7 +18,7 @@ function displayRestaurants() {
     return r;
   });
 }
-function hasVisibleMenu(r) { return isReady(r) || (previewMode && r.is_preview === true && r.menu_date === yesterdayDate() && currentData.date === kstDate()); }
+function hasVisibleMenu(r) { return r.is_past === true || isReady(r) || (previewMode && r.is_preview === true && r.menu_date === yesterdayDate() && currentData.date === kstDate()); }
 function linkNode(text, url) {
   const node = element('a', '', text); node.href = url; node.target = '_blank'; node.rel = 'noopener noreferrer'; return node;
 }
@@ -45,13 +49,13 @@ function renderCards() {
     .sort((a, b) => hasVisibleMenu(b) - hasVisibleMenu(a));
   for (const r of rows) {
     const ready = hasVisibleMenu(r);
-    const stale = currentData.date !== kstDate();
+    const stale = !r.is_past && currentData.date !== kstDate();
     const card = element('article', `card${ready ? ' ready' : ''}`);
     const side = element('div', 'card-side'), main = element('div', 'card-main');
     const heading = element('div', 'card-header');
     const names = element('div');
     names.append(element('p', 'region', `${r.region_name} / ${r.category}${r.registration === "automatic" ? " · 자동 발견" : ""}`), element('h2', '', r.name));
-    heading.append(names, element('span', `badge${ready ? ' confirmed' : ''}`, r.is_preview ? `테스트 · ${r.menu_date} 메뉴` : stale ? '지난 수집 기록' : labels[r.status] || '확인 필요'));
+    heading.append(names, element('span', `badge${ready ? ' confirmed' : ''}`, r.is_past ? '지난 메뉴' : r.is_preview ? `테스트 · ${r.menu_date} 메뉴` : stale ? '지난 수집 기록' : labels[r.status] || '확인 필요'));
     const mapUrl = safeUrl(r.map_url) || `https://map.naver.com/p/search/${encodeURIComponent(r.name + ' ' + (r.location || '강남역'))}`;
     const location = element('p', 'location');
     location.append(element('span', '', r.location || '주소 확인 중'), document.createTextNode(' · '), linkNode('네이버지도 ↗', mapUrl));
@@ -70,7 +74,7 @@ function renderCards() {
       if (infoUrl) details.append(linkNode(`정보 출처${r.info_checked_at ? ' · 조사 ' + r.info_checked_at : ''} ↗`, infoUrl));
       info.append(details);
     }
-    side.append(info);
+    if (!r.is_past) side.append(info);
     if (r.source_note) main.append(element('p', 'fine-print', r.source_note));
     if (ready) {
       const dishes = element('div', 'dishes');
@@ -121,6 +125,75 @@ function renderCards() {
   }
   if (!rows.length) grid.append(element('p', 'empty', '조건에 맞는 식당이 없습니다. 검색어나 필터를 바꿔 주세요.'));
 }
+function renderStatus() {
+  const data = currentData;
+  stampDate();
+  document.getElementById('updated').textContent = `최근 수집 ${data.updated_at_korean}`;
+  const confirmed = data.restaurants.filter(isReady).length;
+  document.getElementById('summary').textContent = `${data.restaurants.length}개 식당 중 ${confirmed}곳의 오늘 메뉴 확인`;
+  const notice = document.getElementById('notice');
+  notice.hidden = data.date === kstDate();
+  notice.textContent = `현재 기록은 ${data.date} 기준입니다. 오늘 메뉴는 아직 확인되지 않았습니다.`;
+  const weather = document.getElementById('weather'); weather.replaceChildren(element('strong', '', '강남역 오늘 날씨'));
+  const w = data.weather?.provider === "네이버 날씨" ? data.weather : null;
+  if (w && (w.weather_date === kstDate() || w.observed_at?.startsWith(kstDate()))) {
+    weather.append(element('p', 'now', `${w.description} · ${w.temperature}°C / 체감 ${w.apparent_temperature ?? '—'}°C`),
+      element('p', 'fine-print', `최저 ${w.low ?? '—'}°C · 최고 ${w.high ?? '—'}°C · 강수확률 ${w.rain_probability ?? '—'}%`),
+      linkNode(`${w.provider || '네이버 날씨'} · ${(w.fetched_at || w.observed_at).slice(11,16)} ${w.fetched_at ? '조회' : '관측'}`, safeUrl(w.source_url) || 'https://weather.naver.com/today/09680101?cpName=KMA'));
+  } else weather.append(element('p', '', '네이버 날씨 정보를 불러오지 못했습니다. 메뉴는 계속 확인할 수 있어요.'));
+  if (!w) weather.append(linkNode('네이버 강남역 날씨 확인 ↗', 'https://weather.naver.com/today/09680101?cpName=KMA'));
+  const rec = document.getElementById('recommendation'); rec.replaceChildren();
+  const a = data.ai_recommendation;
+  rec.hidden = !(a && 'weather_provider' in a && (!a.weather_provider || a.weather_provider === '네이버 날씨') && a.menu_date === kstDate() && !previewMode && isReady(data.restaurants.find(r => r.id === a.restaurant_id) || {}));
+  if (!rec.hidden) rec.append(element('strong', '', `오늘의 AI 점심 추천 · ${a.restaurant_name}`),
+    element('p', 'pick', (a.dishes || []).join(' · ')), element('p', 'reason', a.reason), element('p', 'fine-print', `확인된 메뉴를 바탕으로 한 AI 추천입니다.${a.weather_observed_at ? ' 날씨 기준 ' + a.weather_observed_at.slice(11,16) + ' KST' : ''}`));
+  const previewNotice = document.getElementById('preview-notice'); previewNotice.hidden = !previewMode;
+  if (previewMode) {
+    previewNotice.textContent = `테스트 미리보기: 오늘 메뉴가 없으면 ${yesterdayDate()} 메뉴를 표시합니다. 어제 메뉴는 오늘 제공 여부를 뜻하지 않습니다.`;
+    document.getElementById('summary').textContent = '테스트 미리보기 · 오늘 / 어제 메뉴';
+    document.getElementById('preview-link').textContent = '오늘 메뉴 화면으로 돌아가기';
+    document.getElementById('preview-link').href = './';
+    document.querySelector('.ready-filter').lastChild.textContent = ' 확인된 메뉴만';
+  }
+  const select = document.getElementById('region');
+  const chosen = select.value;
+  select.replaceChildren(element('option', '', '전체 지역')); select.firstChild.value = '';
+  for (const [id, name] of new Map(data.restaurants.map(r => [r.region, r.region_name]))) {
+    const option = element('option', '', name); option.value = id; select.append(option);
+  }
+  select.value = chosen;
+  if (selectedDate) showPastStatus();
+  document.querySelector('.ready-filter').hidden = Boolean(selectedDate);
+}
+function dateLabel(date) {
+  return new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', weekday: 'short' }).format(new Date(`${date}T12:00:00+09:00`));
+}
+function showPastStatus() {
+  document.getElementById('summary').textContent = `${dateLabel(selectedDate)} 메뉴 · ${historyDays[selectedDate].length}곳 확인`;
+  const notice = document.getElementById('notice'); notice.hidden = false;
+  notice.textContent = `${dateLabel(selectedDate)}의 지난 메뉴입니다. 오늘 제공되는 메뉴가 아닙니다.`;
+  document.getElementById('weather').replaceChildren(element('strong', '', '지난 메뉴 기록'), element('p', 'now', '날짜를 ‘오늘’로 바꾸면 돌아갑니다'));
+  document.getElementById('recommendation').hidden = true;
+  document.getElementById('preview-notice').hidden = true;
+}
+async function loadHistory(data) {
+  if (historyVersion !== data.updated_at_korean) {
+    try {
+      const response = await fetch('./data/history.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error('fetch_failed');
+      historyDays = (await response.json()).days || {};
+      historyVersion = data.updated_at_korean;
+    } catch { /* 지난 기록이 없어도 오늘 메뉴는 그대로 보여준다 */ }
+  }
+  const select = document.getElementById('date');
+  const today = element('option', '', '오늘'); today.value = '';
+  select.replaceChildren(today);
+  for (const date of Object.keys(historyDays).filter(d => d < kstDate()).sort().reverse()) {
+    const option = element('option', '', dateLabel(date)); option.value = date; select.append(option);
+  }
+  if (!historyDays[selectedDate]) selectedDate = '';
+  select.value = selectedDate;
+}
 async function loadTodayData() {
   try {
     const response = await fetch('./data/today.json', { cache: 'no-store' });
@@ -128,41 +201,8 @@ async function loadTodayData() {
     const data = await response.json();
     if (!Array.isArray(data.restaurants)) throw new Error('invalid_data');
     currentData = data;
-    stampDate();
-    document.getElementById('updated').textContent = `최근 수집 ${data.updated_at_korean}`;
-    const confirmed = data.restaurants.filter(isReady).length;
-    document.getElementById('summary').textContent = `${data.restaurants.length}개 식당 중 ${confirmed}곳의 오늘 메뉴 확인`;
-    const notice = document.getElementById('notice');
-    notice.hidden = data.date === kstDate();
-    notice.textContent = `현재 기록은 ${data.date} 기준입니다. 오늘 메뉴는 아직 확인되지 않았습니다.`;
-    const weather = document.getElementById('weather'); weather.replaceChildren(element('strong', '', '강남역 오늘 날씨'));
-    const w = data.weather?.provider === "네이버 날씨" ? data.weather : null;
-    if (w && (w.weather_date === kstDate() || w.observed_at?.startsWith(kstDate()))) {
-      weather.append(element('p', 'now', `${w.description} · ${w.temperature}°C / 체감 ${w.apparent_temperature ?? '—'}°C`),
-        element('p', 'fine-print', `최저 ${w.low ?? '—'}°C · 최고 ${w.high ?? '—'}°C · 강수확률 ${w.rain_probability ?? '—'}%`),
-        linkNode(`${w.provider || '네이버 날씨'} · ${(w.fetched_at || w.observed_at).slice(11,16)} ${w.fetched_at ? '조회' : '관측'}`, safeUrl(w.source_url) || 'https://weather.naver.com/today/09680101?cpName=KMA'));
-    } else weather.append(element('p', '', '네이버 날씨 정보를 불러오지 못했습니다. 메뉴는 계속 확인할 수 있어요.'));
-    if (!w) weather.append(linkNode('네이버 강남역 날씨 확인 ↗', 'https://weather.naver.com/today/09680101?cpName=KMA'));
-    const rec = document.getElementById('recommendation'); rec.replaceChildren();
-    const a = data.ai_recommendation;
-    rec.hidden = !(a && 'weather_provider' in a && (!a.weather_provider || a.weather_provider === '네이버 날씨') && a.menu_date === kstDate() && !previewMode && isReady(data.restaurants.find(r => r.id === a.restaurant_id) || {}));
-    if (!rec.hidden) rec.append(element('strong', '', `오늘의 AI 점심 추천 · ${a.restaurant_name}`),
-      element('p', 'pick', (a.dishes || []).join(' · ')), element('p', 'reason', a.reason), element('p', 'fine-print', `확인된 메뉴를 바탕으로 한 AI 추천입니다.${a.weather_observed_at ? ' 날씨 기준 ' + a.weather_observed_at.slice(11,16) + ' KST' : ''}`));
-    const previewNotice = document.getElementById('preview-notice'); previewNotice.hidden = !previewMode;
-    if (previewMode) {
-      previewNotice.textContent = `테스트 미리보기: 오늘 메뉴가 없으면 ${yesterdayDate()} 메뉴를 표시합니다. 어제 메뉴는 오늘 제공 여부를 뜻하지 않습니다.`;
-      document.getElementById('summary').textContent = '테스트 미리보기 · 오늘 / 어제 메뉴';
-      document.getElementById('preview-link').textContent = '오늘 메뉴 화면으로 돌아가기';
-      document.getElementById('preview-link').href = './';
-      document.querySelector('.ready-filter').lastChild.textContent = ' 확인된 메뉴만';
-    }
-    const select = document.getElementById('region');
-    const chosen = select.value;
-    select.replaceChildren(element('option', '', '전체 지역')); select.firstChild.value = '';
-    for (const [id, name] of new Map(data.restaurants.map(r => [r.region, r.region_name]))) {
-      const option = element('option', '', name); option.value = id; select.append(option);
-    }
-    select.value = chosen;
+    await loadHistory(data);
+    renderStatus();
     renderCards();
   } catch {
     document.getElementById('summary').textContent = '메뉴를 불러오지 못했습니다';
@@ -173,12 +213,17 @@ async function loadTodayData() {
   }
 }
 function stampDate() {
-  const now = new Date(`${kstDate()}T12:00:00+09:00`);
+  const date = selectedDate || kstDate();
+  const now = new Date(`${date}T12:00:00+09:00`);
   const format = options => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', ...options }).format(now);
   document.getElementById('today-week').textContent = format({ weekday: 'long' });
-  document.getElementById('today-date').textContent = kstDate().slice(5).replace('-', '.');
+  document.getElementById('today-date').textContent = date.slice(5).replace('-', '.');
 }
 stampDate();
 for (const id of ['search', 'region', 'ready']) document.getElementById(id).addEventListener('input', renderCards);
+document.getElementById('date').addEventListener('change', event => {
+  selectedDate = event.target.value;
+  if (currentData) { renderStatus(); renderCards(); }
+});
 loadTodayData();
 setInterval(loadTodayData, 5 * 60 * 1000);
