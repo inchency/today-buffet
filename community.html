@@ -1,19 +1,23 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
   <meta name="description" content="강남역 식당 등록 요청과 공개 메뉴 링크를 제보해 주세요.">
   <title>식당·메뉴 제보 — 오늘의 뷔페</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
   <link rel="stylesheet" href="./styles.css"><script src="./community.js" defer></script>
 </head>
 <body><main>
-  <header class="community-header">
-    <a class="wordmark" href="./">오늘의 뷔페 <span>TODAY’S BUFFET</span></a>
+  <header class="topbar">
+    <a class="wordmark" href="./">오늘의 뷔페</a>
     <nav class="site-nav"><a href="./">오늘 메뉴</a><a href="./community.html" aria-current="page">식당·메뉴 제보</a></nav>
-    <p class="eyebrow">맛있는 정보는 나눌수록 든든하게</p>
+  </header>
+  <section class="community-header">
     <h1>이 식당도<br><em>같이 볼까요?</em></h1>
     <p class="community-intro">식당 등록 요청과 메뉴 공지 링크를 남겨 주세요.<br>모든 제보는 공개되며, 지점과 날짜를 확인한 뒤 반영합니다.</p>
-  </header>
+  </section>
   <div class="community-layout">
     <section class="submission-panel" aria-labelledby="form-heading">
       <h2 id="form-heading">새 제보 남기기</h2>

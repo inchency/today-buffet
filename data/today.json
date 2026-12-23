@@ -4,15 +4,15 @@
     "provider": "네이버 날씨",
     "location": "강남구 역삼동",
     "weather_date": "2026-12-23",
-    "fetched_at": "2026-12-23T13:04:59.061675+09:00",
+    "fetched_at": "2026-12-23T21:43:08.526469+09:00",
     "observed_at": null,
-    "temperature": 9.0,
-    "apparent_temperature": 8.3,
-    "description": "맑음",
+    "temperature": 7.5,
+    "apparent_temperature": 7.5,
+    "description": "흐림",
     "precipitation": null,
     "low": 2.0,
     "high": 8.0,
-    "rain_probability": 40,
+    "rain_probability": 30,
     "source_url": "https://weather.naver.com/today/09680101?cpName=KMA",
     "attribution": "날씨 정보: 네이버 날씨",
     "time_note": "원문에 관측시각이 없어 조회시각을 표시합니다"
@@ -27,13 +27,13 @@
     "menu_date": "2026-12-23",
     "provider": "Gemini",
     "model": "gemini-3.1-flash-lite",
-    "weather_observed_at": "2026-12-23T13:04:59.061675+09:00",
+    "weather_observed_at": "2026-12-23T21:43:08.526469+09:00",
     "weather_provider": "네이버 날씨"
   },
   "ai_status": "available",
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T13:04:59.061675+09:00",
-  "updated_at_korean": "2026-12-23 13:04 KST",
+  "updated_at": "2026-12-23T21:43:08.526469+09:00",
+  "updated_at_korean": "2026-12-23 21:43 KST",
   "preview_available": true,
   "schedule": "평일 08:00~19:00, 30분 간격 (시간 외 지연 실행 생략)",
   "restaurants": [
@@ -76,8 +76,8 @@
       "source_url": "https://www.instagram.com/p/DhRY8rtz5EJ/",
       "published_at": "2026-12-23T09:56:10+09:00",
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
-      "collected_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
+      "collected_at": "2026-12-23T21:43:08.526469+09:00",
       "source_checks": [
         {
           "url": "https://www.instagram.com/kangnambabsang3/",
@@ -143,7 +143,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
@@ -176,7 +176,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
@@ -219,15 +219,15 @@
       "menu_date": "2026-12-23",
       "source_url": "https://www.instagram.com/p/DhPXOt1Sxtj/",
       "published_at": "2026-12-22T15:02:21+09:00",
-      "image_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958232399_17920198908510235_7543214535681534529_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzU2Mzk1NTYzOTAzMjY3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=YZPA8OHSFVQQ7kNvwF5jgcA&_nc_oc=AdqHmnSnE9sqbV-rpiMJ3Zw8XpIJ8bIqpWO1D2Pow3ws4eeKmICtGgnzm5Het_SiRkw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Y0pi-7we9S4IMaWBXJUNPA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVm_i-CpepW_GbqkG2qg6cZvir2ZJ21RyDfwDZrxRDKhw&oe=6B312F2C",
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
-      "collected_at": "2026-12-23T13:04:59.061675+09:00",
+      "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958232399_17920198908510235_7543214535681534529_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzU2Mzk1NTYzOTAzMjY3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=YZPA8OHSFVQQ7kNvwHaZO_G&_nc_oc=AdrdZ1vlV0Is1wfwBQhv5pT6w-A7o5H_-ipjI3oT6AT8fWCabmXlnayf3r81HugdJOo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=0BUr2oKwvN_QZfdFQndwBg&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXhgARC1EH3mdxmHmjot1MnlBA_k6Os8cIO-FGLqzkVZw&oe=6B319FAC",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
+      "collected_at": "2026-12-23T21:43:08.526469+09:00",
       "source_checks": [
         {
           "url": "https://www.instagram.com/nollan_buffet/",
           "status": "ok",
           "post_count": 6,
-          "latest_published_at": "2026-12-23T10:30:32+09:00",
+          "latest_published_at": "2026-12-23T16:42:44+09:00",
           "has_today_post": true
         }
       ],
@@ -242,7 +242,7 @@
         "menu_summary": "",
         "source_url": "https://www.instagram.com/p/DhNKDrbyDT4/",
         "published_at": "2026-12-21T18:28:45+09:00",
-        "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/972292905_17920091190510235_5693040866876462214_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Njk0MzA3MjU5MTIzMDIwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=g6YtMY39aygQ7kNvwF43iy6&_nc_oc=AdpjUMB3ERScsg2SEDuYamMZbLeLxV1BGqHceoC7YsDftobGYdOo57crKhHGoLzJnrI&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Y0pi-7we9S4IMaWBXJUNPA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7kN1OkUYZYHvck3cWmkqlzT986bt9-7gSg-3dGlIBnQ&oe=6B311D39",
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/972292905_17920091190510235_5693040866876462214_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Njk0MzA3MjU5MTIzMDIwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=g6YtMY39aygQ7kNvwE9Uf8H&_nc_oc=AdpPTggMJ2BEW44Bvy1cXsaIE2spmiWjJMX2JGPwHnBUoIuGvuTB5DPeTjyZ1e8BOwo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=0BUr2oKwvN_QZfdFQndwBg&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUVPq_j7WG7NyKlsFt1TYkhRFjpqn2NCeQ79cn26ij_Ig&oe=6B318DB9",
         "verified_source": "https://www.instagram.com/nollan_buffet/"
       }
     },
@@ -274,7 +274,7 @@
       "source_url": "https://www.instagram.com/k_chans_chance/",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -318,7 +318,7 @@
       "source_url": "https://welplan.pmh.codes/restaurants/welstory/REST000066/%ED%99%94%EC%9E%AC%EC%84%9C%EC%B4%88",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -365,9 +365,9 @@
       "menu_date": "2026-12-23",
       "source_url": "https://www.instagram.com/p/DhMTPFqT1ZU/",
       "published_at": "2026-12-21T10:30:00+09:00",
-      "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/954747240_18107427323359251_4129275584849205317_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjcwMTk2NDEwODM4NzkyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=5v54A0A598AQ7kNvwFpSu3k&_nc_oc=AdrUtE77l9d_jaToTIpAEPXljw2Fhgi-wojwG1E5ZSvE70wMVGdYd_Ih0i1WUJkypAY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=iWUJgO-Fje6HbIxHhgYgEw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWP9tHvbXcUH--KmafHzK6wDsoj7U8ptbR9YQwS3KvMnA&oe=6B312EA0",
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
-      "collected_at": "2026-12-23T13:04:59.061675+09:00",
+      "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/954747240_18107427323359251_4129275584849205317_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjcwMTk2NDEwODM4NzkyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=8l0058SGD1UQ7kNvwERSrG4&_nc_oc=Adqk11aHZ3DmTRa2AD76DqitpPOlEfJwdYNvg-HhaWZKRLmXfYOQlyO3RAf13Z2PZKg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=vDMT0qJC4Ux_qrnyGjvQew&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWEEuoV-KsR8HCCFUJodDcTjaX7qUe_U09UF46yQsT0ag&oe=6B319F20",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
+      "collected_at": "2026-12-23T21:43:08.526469+09:00",
       "source_checks": [
         {
           "url": "https://www.instagram.com/gangnamkoreanfoods/",
@@ -382,7 +382,7 @@
       "date_evidence": "12월 23일 수요일",
       "verified_source": "https://www.instagram.com/gangnamkoreanfoods/",
       "notice_image": {
-        "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958125705_18107641739359251_2265523935642901911_n.jpg?stp=dst-jpegr_e35_p1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE3OTE4MzY5OTc2Njk2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5oZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTldkSlcifQ%3D%3D&_nc_ohc=qCsqfzaWTlQQ7kNvwFnwHHB&_nc_oc=AdqQ7R41jvCs-l5hQo4kjeaeexX50VZfbRtCnbNWhjo41whzusxSfLPLXZR9c-yFSJs&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=iWUJgO-Fje6HbIxHhgYgEw&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQIAAAA&oh=00_AQViVSoadg38LVEhnxnLJOa_Crp1eCzFW9p3ao8RkO9Mjw&oe=6B310AA7",
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958125705_18107641739359251_2265523935642901911_n.jpg?stp=dst-jpegr_e35_p1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE3OTE4MzY5OTc2Njk2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5oZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTldkSlcifQ%3D%3D&_nc_ohc=qCsqfzaWTlQQ7kNvwFaoKlI&_nc_oc=AdrLi45am3cXIFcGFm8872XtFGjFCNdMaKzO8H6-Grc6bWOFoefpLaC0Hs-RGHfE8g4&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=vDMT0qJC4Ux_qrnyGjvQew&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQIAAAA&oh=00_AQU4QfYWoV9L6VOOcMXiEuSzXA0dsTCHbRJ3laxh5ejwWg&oe=6B317B27",
         "source_url": "https://www.instagram.com/p/DhRjI6wkzEU/",
         "published_at": "2026-12-23T11:24:51+09:00"
       }
@@ -415,7 +415,7 @@
       "source_url": "https://www.instagram.com/underground.gangnam/",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -464,9 +464,9 @@
       "menu_date": "2026-12-23",
       "source_url": "https://www.instagram.com/p/DhKt9VqK7sE/",
       "published_at": "2026-12-20T19:44:48+09:00",
-      "image_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958295384_18197601505410141_679990061344238502_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI1NjU0MTYzNzcyMDgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=kWcNukreNX4Q7kNvwHIAJi3&_nc_oc=Adr5t6rqVQaaS7DcQ4pPxcdhEtFAKPrdoXvu9jzMR6r5m93QJ0AJP4_sLHj2F8HBsP4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=xb4uyjJ5c-ehmgi1VuI2VA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVjagbZRhm4O6TI71M7kwPY-UJjDXz0OvyNCXgbSskX9g&oe=6B310A73",
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
-      "collected_at": "2026-12-23T13:04:59.061675+09:00",
+      "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958295384_18197601505410141_679990061344238502_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI1NjU0MTYzNzcyMDgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=kWcNukreNX4Q7kNvwFMHrMr&_nc_oc=AdqLOnZwqXebvk_QoTFkPgfkjytxfWrcVSK6lt4S8K_XHtAs6wcfqwRUqHNvobFa5K4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=qpr_DALLJkQJ-_YCg45I7A&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW1uUcn_5p50Ysp3t7H4Zl567RwD80oES578Fafg5Gzvw&oe=6B317AF3",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
+      "collected_at": "2026-12-23T21:43:08.526469+09:00",
       "source_checks": [
         {
           "url": "https://www.instagram.com/omirakitchen/",
@@ -481,7 +481,7 @@
       "date_evidence": "12월 23일(수)",
       "verified_source": "https://www.instagram.com/omirakitchen/",
       "notice_image": {
-        "image_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958295384_18197601505410141_679990061344238502_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI1NjU0MTYzNzcyMDgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=kWcNukreNX4Q7kNvwHIAJi3&_nc_oc=Adr5t6rqVQaaS7DcQ4pPxcdhEtFAKPrdoXvu9jzMR6r5m93QJ0AJP4_sLHj2F8HBsP4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=xb4uyjJ5c-ehmgi1VuI2VA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVjagbZRhm4O6TI71M7kwPY-UJjDXz0OvyNCXgbSskX9g&oe=6B310A73",
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958295384_18197601505410141_679990061344238502_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI1NjU0MTYzNzcyMDgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=kWcNukreNX4Q7kNvwFMHrMr&_nc_oc=AdqLOnZwqXebvk_QoTFkPgfkjytxfWrcVSK6lt4S8K_XHtAs6wcfqwRUqHNvobFa5K4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=qpr_DALLJkQJ-_YCg45I7A&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW1uUcn_5p50Ysp3t7H4Zl567RwD80oES578Fafg5Gzvw&oe=6B317AF3",
         "source_url": "https://www.instagram.com/p/DhKt9VqK7sE/",
         "published_at": "2026-12-20T19:44:48+09:00"
       }
@@ -522,9 +522,9 @@
       "menu_date": "2026-12-23",
       "source_url": "https://www.instagram.com/p/DhRb-v3jUD3/",
       "published_at": "2026-12-23T10:22:17+09:00",
-      "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966321514_17917309419480400_5052924495564745476_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE0NzcwMjQ2ODY2NTIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=bEPMIpyDcBoQ7kNvwEw9ATA&_nc_oc=AdpJtFHae1sMp63o50oePmh_e97OAGQw1DnfDUbktP8Gtpo0oA8FL_ZRgUEriQbc9GQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=vYTA8WMriUWosh8st0jlzQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVIEP9vQO3RdLLQbShHL9eeFMpmBiH4Xx9hLTFvbElwGA&oe=6B310516",
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
-      "collected_at": "2026-12-23T13:04:59.061675+09:00",
+      "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966321514_17917309419480400_5052924495564745476_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE0NzcwMjQ2ODY2NTIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=bEPMIpyDcBoQ7kNvwFa_Ndf&_nc_oc=Ado25ZH5u7EiNshzLkKMr9LPhqonAaheXDBTv2hrW2JZr22ZiwlljbRdknZZqDtMUdE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=hCD-Ye3v85xLzkmnTu_9qA&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUKoWYBMRMQnmJ_d-pIdMfVVbnVP7IrLDwHiVKj4hgdmg&oe=6B31ADD6",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
+      "collected_at": "2026-12-23T21:43:08.526469+09:00",
       "source_checks": [
         {
           "url": "https://www.instagram.com/daeun_bsang/",
@@ -539,7 +539,7 @@
       "date_evidence": "12/23일 수요일",
       "verified_source": "https://www.instagram.com/daeun_bsang/",
       "notice_image": {
-        "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966321514_17917309419480400_5052924495564745476_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE0NzcwMjQ2ODY2NTIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=bEPMIpyDcBoQ7kNvwEw9ATA&_nc_oc=AdpJtFHae1sMp63o50oePmh_e97OAGQw1DnfDUbktP8Gtpo0oA8FL_ZRgUEriQbc9GQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=vYTA8WMriUWosh8st0jlzQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVIEP9vQO3RdLLQbShHL9eeFMpmBiH4Xx9hLTFvbElwGA&oe=6B310516",
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966321514_17917309419480400_5052924495564745476_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE0NzcwMjQ2ODY2NTIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=bEPMIpyDcBoQ7kNvwFa_Ndf&_nc_oc=Ado25ZH5u7EiNshzLkKMr9LPhqonAaheXDBTv2hrW2JZr22ZiwlljbRdknZZqDtMUdE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=hCD-Ye3v85xLzkmnTu_9qA&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUKoWYBMRMQnmJ_d-pIdMfVVbnVP7IrLDwHiVKj4hgdmg&oe=6B31ADD6",
         "source_url": "https://www.instagram.com/p/DhRb-v3jUD3/",
         "published_at": "2026-12-23T10:22:17+09:00"
       }
@@ -572,7 +572,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-23T13:04:59.061675+09:00",
+      "checked_at": "2026-12-23T21:43:08.526469+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
