@@ -3,38 +3,25 @@
   "weather": {
     "provider": "네이버 날씨",
     "location": "강남구 역삼동",
-    "weather_date": "2026-12-31",
-    "fetched_at": "2026-12-31T13:25:40.217000+09:00",
+    "weather_date": "2027-01-01",
+    "fetched_at": "2027-01-01T12:26:48.533100+09:00",
     "observed_at": null,
-    "temperature": 2.4,
-    "apparent_temperature": 2.4,
-    "description": "흐림",
+    "temperature": -7.5,
+    "apparent_temperature": -12.5,
+    "description": "맑음",
     "precipitation": null,
-    "low": -3.0,
-    "high": 3.0,
-    "rain_probability": 60,
+    "low": -14.0,
+    "high": -7.0,
+    "rain_probability": 0,
     "source_url": "https://weather.naver.com/today/09680101?cpName=KMA",
     "attribution": "날씨 정보: 네이버 날씨",
     "time_note": "원문에 관측시각이 없어 조회시각을 표시합니다"
   },
-  "ai_recommendation": {
-    "restaurant_id": "gangnam-baekban",
-    "restaurant_name": "강남백반집",
-    "dishes": [
-      "얼큰 시원한 콩나물 김치찌개",
-      "고추마요 치킨"
-    ],
-    "reason": "흐리고 쌀쌀한 날씨에는 얼큰 시원한 콩나물 김치찌개가 몸을 따뜻하게 녹여줄 것입니다. 든든한 고추마요 치킨까지 곁들여 기분 좋은 식사를 즐겨보세요.",
-    "menu_date": "2026-12-31",
-    "provider": "Gemini",
-    "model": "gemini-3.1-flash-lite",
-    "weather_observed_at": "2026-12-31T13:25:40.217000+09:00",
-    "weather_provider": "네이버 날씨"
-  },
-  "ai_status": "available",
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T13:25:40.217000+09:00",
-  "updated_at_korean": "2026-12-31 13:25 KST",
+  "ai_recommendation": null,
+  "ai_status": "ok",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T12:26:48.533100+09:00",
+  "updated_at_korean": "2027-01-01 12:26 KST",
   "preview_available": true,
   "schedule": "평일 08:00~19:00, 30분 간격 (시간 외 지연 실행 생략)",
   "restaurants": [
@@ -56,63 +43,48 @@
       "channel_audit": "",
       "source_label": "",
       "source_note": "",
-      "status": "READY",
-      "dishes": [
-        "계란스크램블",
-        "생선까스",
-        "궁중식잡채",
-        "황태 미역국",
-        "도라지무침",
-        "콩 나물",
-        "멸치볶음",
-        "양념고추지",
-        "햄야채볶음밥",
-        "과일",
-        "야채샐러드",
-        "배추김치",
-        "토스트"
-      ],
-      "menu_date": "2026-12-31",
-      "source_url": "https://www.instagram.com/p/Dhl_t4JTBcb/",
-      "published_at": "2026-12-31T09:59:47+09:00",
+      "status": "PENDING",
+      "dishes": [],
+      "menu_date": null,
+      "source_url": "https://www.instagram.com/kangnambabsang3/",
+      "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
-      "collected_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
+      "collected_at": null,
       "source_checks": [
         {
           "url": "https://www.instagram.com/kangnambabsang3/",
           "status": "ok",
           "post_count": 6,
           "latest_published_at": "2026-12-31T09:59:47+09:00",
-          "has_today_post": true
+          "has_today_post": false
         }
       ],
-      "menu_summary": "계란스크램블, 생선까스, 궁중식잡채, 황태 미역국, 도라지무침, 콩 나물, 멸치볶음, 양념고추지, 햄야채볶음밥, 과일, 야채샐러드, 배추김치, 토스트",
-      "verified_source": "https://www.instagram.com/kangnambabsang3/",
       "previous_menu": {
         "status": "READY",
-        "menu_date": "2026-12-30",
+        "menu_date": "2026-12-31",
         "dishes": [
-          "제육볶음",
-          "궁중잡채",
-          "모듬튀김",
-          "해물부추전",
-          "김치 찌개",
-          "청경채나물",
-          "상추쌈",
-          "어묵조림",
-          "콩나물밥",
+          "계란스크램블",
+          "생선까스",
+          "궁중식잡채",
+          "황태 미역국",
+          "도라지무침",
+          "콩 나물",
+          "멸치볶음",
+          "양념고추지",
+          "햄야채볶음밥",
           "과일",
           "야채샐러드",
           "배추김치",
           "토스트"
         ],
-        "menu_summary": "제육볶음, 궁중잡채, 모듬튀김, 해물부추전, 김치 찌개, 청경채나물, 상추쌈, 어묵조림, 콩나물밥, 과일, 야채샐러드, 배추김치, 토스트",
-        "source_url": "https://www.instagram.com/p/DhjblwFzt46/",
-        "published_at": "2026-12-30T10:05:37+09:00",
+        "menu_summary": "계란스크램블, 생선까스, 궁중식잡채, 황태 미역국, 도라지무침, 콩 나물, 멸치볶음, 양념고추지, 햄야채볶음밥, 과일, 야채샐러드, 배추김치, 토스트",
+        "source_url": "https://www.instagram.com/p/Dhl_t4JTBcb/",
+        "published_at": "2026-12-31T09:59:47+09:00",
         "image_url": null,
         "verified_source": "https://www.instagram.com/kangnambabsang3/"
-      }
+      },
+      "menu_summary": "오늘 날짜의 메뉴 공지가 아직 확인되지 않았습니다"
     },
     {
       "id": "milhoegwan",
@@ -144,7 +116,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
@@ -177,7 +149,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
@@ -203,51 +175,34 @@
       "channel_audit": "",
       "source_label": "",
       "source_note": "",
-      "status": "READY",
-      "dishes": [
-        "제육쌈밥",
-        "매콤두부조림",
-        "돼지고기잡채",
-        "김치콩나물국",
-        "유채나물",
-        "숙주게살무침",
-        "양념고추지",
-        "양배추샐러드",
-        "딸기잼샌드위치",
-        "사계귤",
-        "피땅콩",
-        "누룽지숭늉",
-        "아이스티"
-      ],
-      "menu_date": "2026-12-31",
-      "source_url": "https://www.instagram.com/p/DhkBWmlyema/",
-      "published_at": "2026-12-30T15:36:14+09:00",
-      "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/983079311_17921278038510235_2385175158979229162_n.jpg?stp=c0.192.1184.1184a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzM3ODcxNTEwNjIwODE1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJCMDh4UjYyZW0ifQ%3D%3D&_nc_ohc=VMN46Htlx-wQ7kNvwHCtc6U&_nc_oc=AdqTlYAhXC4E2HSQ15td3MdmdhuF2_sRwvNfw_ZDX7uF8afXZg0NxfFWrlwXLCACXuY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=te7EuQuG2EXoPCPO3AOrKQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQYsRdwgeJrp3nADIfC8VP_I9YuFiua2SYyGmlF9BmjL3g&oe=6B3B9F6E",
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
-      "collected_at": "2026-12-31T13:25:40.217000+09:00",
+      "status": "PENDING",
+      "dishes": [],
+      "menu_date": null,
+      "source_url": "https://www.instagram.com/nollan_buffet/",
+      "published_at": null,
+      "image_url": null,
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
+      "collected_at": null,
       "source_checks": [
         {
           "url": "https://www.instagram.com/nollan_buffet/",
           "status": "ok",
           "post_count": 6,
           "latest_published_at": "2026-12-31T10:47:06+09:00",
-          "has_today_post": true
+          "has_today_post": false
         }
       ],
-      "menu_summary": "제육쌈밥, 매콤두부조림, 돼지고기잡채, 김치콩나물국, 유채나물, 숙주게살무침, 양념고추지, 양배추샐러드, 딸기잼샌드위치, 사계귤, 피땅콩, 누룽지숭늉, 아이스티",
-      "extraction_method": "gemini_ocr",
-      "date_evidence": "12월 31일",
-      "verified_source": "https://www.instagram.com/nollan_buffet/",
       "previous_menu": {
         "status": "IMAGE_ONLY",
-        "menu_date": "2026-12-30",
+        "menu_date": "2026-12-31",
         "dishes": [],
         "menu_summary": "",
-        "source_url": "https://www.instagram.com/p/Dhhn2FmSWyT/",
-        "published_at": "2026-12-29T17:13:51+09:00",
-        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/982894515_17921151816510235_2793640802950894990_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjcwMzU3OTU0MTYzMDA5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=adqlKC0K-ZMQ7kNvwGQqdPz&_nc_oc=Adqj6_5JJ1mXuPHzLsIONeEjIPRysJc6MSmID-ZXK_6tCXwOQaGl5VWgk8tblDjGJbY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=te7EuQuG2EXoPCPO3AOrKQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQaJed5ZLAuA16RBJ59wd6CCYyh7Wr7vHJm9VMjrDv0hZg&oe=6B3BC164",
+        "source_url": "https://www.instagram.com/p/DhkBWmlyema/",
+        "published_at": "2026-12-30T15:36:14+09:00",
+        "image_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/983079311_17921278038510235_2385175158979229162_n.jpg?stp=c0.192.1184.1184a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzM3ODcxNTEwNjIwODE1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTE4NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJCMDh4UjYyZW0ifQ%3D%3D&_nc_ohc=VMN46Htlx-wQ7kNvwHUyUYB&_nc_oc=Adp-u7Izs-he__jXFIwwVP6Z3qTl7mCZMhBpRpqvLgzJ_S394GzB8vnE3FoXZ5x03nA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=Hh7jOyyIR7Fx5g7neNjGIw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbwhnnLg4Tdmv1ztbpnQq3osJ9dx-v0nkxsYFl09wGbig&oe=6B3CF0EE",
         "verified_source": "https://www.instagram.com/nollan_buffet/"
-      }
+      },
+      "menu_summary": "오늘 날짜의 메뉴 공지가 아직 확인되지 않았습니다"
     },
     {
       "id": "chans-chance",
@@ -277,7 +232,7 @@
       "source_url": "https://www.instagram.com/k_chans_chance/",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -321,7 +276,7 @@
       "source_url": "https://welplan.pmh.codes/restaurants/welstory/REST000066/%ED%99%94%EC%9E%AC%EC%84%9C%EC%B4%88",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -354,24 +309,14 @@
       "channel_audit": "",
       "source_label": "",
       "source_note": "",
-      "status": "READY",
-      "dishes": [
-        "흑미밥/흰밥",
-        "얼큰 시원한 콩나물 김치찌개",
-        "고추마요 치킨",
-        "짜장 떡볶이 + 쫄면",
-        "소세지 야채 구이",
-        "송이 난자 완스",
-        "견과류 참깨 샐러드",
-        "배추김치",
-        "미니 붕어빵"
-      ],
-      "menu_date": "2026-12-31",
-      "source_url": "https://www.instagram.com/p/DheLC8hTerT/",
-      "published_at": "2026-12-28T09:05:02+09:00",
-      "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958292246_18108227786359251_2092563311659538805_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTczMjQ5NDg2ODYwNTY1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=PcufsTdPF8UQ7kNvwE3tzza&_nc_oc=AdqlwggKfk7YCQ6i1BPOpJblH4k4J7tdiXq3XsNMR6NfI8h1ByqPsASMhLTYMNUyeGg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0eCtg2eoDPZMOtn1uu1ILw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbNTED5ZXEFvo9RdQvWTWr5ZFjRg7Xnd8CjhYrUKsKy7A&oe=6B3BC1EC",
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
-      "collected_at": "2026-12-31T13:25:40.217000+09:00",
+      "status": "PENDING",
+      "dishes": [],
+      "menu_date": null,
+      "source_url": "https://www.instagram.com/gangnamkoreanfoods/",
+      "published_at": null,
+      "image_url": null,
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
+      "collected_at": null,
       "source_checks": [
         {
           "url": "https://www.instagram.com/gangnamkoreanfoods/",
@@ -381,15 +326,12 @@
           "has_today_post": false
         }
       ],
-      "menu_summary": "흑미밥/흰밥, 얼큰 시원한 콩나물 김치찌개, 고추마요 치킨, 짜장 떡볶이 + 쫄면, 소세지 야채 구이, 송이 난자 완스, 견과류 참깨 샐러드, 배추김치, 미니 붕어빵",
-      "extraction_method": "gemini_ocr",
-      "date_evidence": "12월 31일 목요일",
-      "verified_source": "https://www.instagram.com/gangnamkoreanfoods/",
       "notice_image": {
-        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958292246_18108227786359251_2092563311659538805_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTczMjQ5NDg2ODYwNTY1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=PcufsTdPF8UQ7kNvwE3tzza&_nc_oc=AdqlwggKfk7YCQ6i1BPOpJblH4k4J7tdiXq3XsNMR6NfI8h1ByqPsASMhLTYMNUyeGg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0eCtg2eoDPZMOtn1uu1ILw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbNTED5ZXEFvo9RdQvWTWr5ZFjRg7Xnd8CjhYrUKsKy7A&oe=6B3BC1EC",
+        "image_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958292246_18108227786359251_2092563311659538805_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTczMjQ5NDg2ODYwNTY1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=PcufsTdPF8UQ7kNvwG25mRj&_nc_oc=AdpVEQkb-EBjyPanyDmNoRCnuwNygAAKdQWEZ2ToUN6-8jJSzHKmhexCTb8UIG0KfO4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=9hSUnI32aRWab_fyNOhZOA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZ8dKLDxbj1U9M9HM2w-qaIxw6SZX_9XJY9FQt6hOWaYQ&oe=6B3CDB2C",
         "source_url": "https://www.instagram.com/p/DheLC8hTerT/",
         "published_at": "2026-12-28T09:05:02+09:00"
-      }
+      },
+      "menu_summary": "오늘 날짜의 메뉴 공지가 아직 확인되지 않았습니다"
     },
     {
       "id": "underground",
@@ -419,7 +361,7 @@
       "source_url": "https://www.instagram.com/underground.gangnam/",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -453,24 +395,14 @@
       "channel_audit": "",
       "source_label": "",
       "source_note": "",
-      "status": "READY",
-      "dishes": [
-        "직화 제육볶음",
-        "동그랑땡전",
-        "탕수육",
-        "매콤 비빔라면",
-        "파개장",
-        "양배추쌈",
-        "브로콜리 & 초장",
-        "배추 김치",
-        "오늘의 특밥 햄 볶음밥"
-      ],
-      "menu_date": "2026-12-31",
-      "source_url": "https://www.instagram.com/p/DhdKk6Yq7x0/",
-      "published_at": "2026-12-27T23:41:10+09:00",
-      "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/960637745_18198201943410141_4241332248600129057_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTQ0ODk1NjAxNTI2MjgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE1Mi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=sCfEy0io_0QQ7kNvwG9j4gj&_nc_oc=AdrDbOkAVdd9m_vXkleeSuRNZmIwKRem_2H3CC1SOPk6YHtdkRs7Qe7sbidJyuBAcO0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ny7p9ZnRtZr4ew-NE5jxNg&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbETzNTs-oIuSbjtfqHV7wLEyTJa4HXPp5esa8byU9zPA&oe=6B3BA050",
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
-      "collected_at": "2026-12-31T13:25:40.217000+09:00",
+      "status": "PENDING",
+      "dishes": [],
+      "menu_date": null,
+      "source_url": "https://www.instagram.com/omirakitchen/",
+      "published_at": null,
+      "image_url": null,
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
+      "collected_at": null,
       "source_checks": [
         {
           "url": "https://www.instagram.com/omirakitchen/",
@@ -480,15 +412,12 @@
           "has_today_post": false
         }
       ],
-      "menu_summary": "직화 제육볶음, 동그랑땡전, 탕수육, 매콤 비빔라면, 파개장, 양배추쌈, 브로콜리 & 초장, 배추 김치, 오늘의 특밥 햄 볶음밥",
-      "extraction_method": "gemini_ocr",
-      "date_evidence": "목(31일)",
-      "verified_source": "https://www.instagram.com/omirakitchen/",
       "notice_image": {
-        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/960637745_18198201943410141_4241332248600129057_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTQ0ODk1NjAxNTI2MjgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE1Mi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=sCfEy0io_0QQ7kNvwG9j4gj&_nc_oc=AdrDbOkAVdd9m_vXkleeSuRNZmIwKRem_2H3CC1SOPk6YHtdkRs7Qe7sbidJyuBAcO0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ny7p9ZnRtZr4ew-NE5jxNg&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbETzNTs-oIuSbjtfqHV7wLEyTJa4HXPp5esa8byU9zPA&oe=6B3BA050",
+        "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/960637745_18198201943410141_4241332248600129057_n.jpg?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTQ0ODk1NjAxNTI2MjgzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE1Mi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXFwVTEyZW0ifQ%3D%3D&_nc_ohc=sCfEy0io_0QQ7kNvwGXLejS&_nc_oc=AdqmiluiJvC3-HjcES3Dtse4qXTqSd-56-2GO_8uGguYeVvm5D52f2BWaunLK_TUgDY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=IuFC4R0sR0esnJw6xnhR0w&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQYVq5l8HmB4kr53X-fyKOjKYQIPNXvh-XH5zi0Mt4859g&oe=6B3CF1D0",
         "source_url": "https://www.instagram.com/p/DhdKk6Yq7x0/",
         "published_at": "2026-12-27T23:41:10+09:00"
-      }
+      },
+      "menu_summary": "오늘 날짜의 메뉴 공지가 아직 확인되지 않았습니다"
     },
     {
       "id": "donchicken-yeoksam",
@@ -512,13 +441,13 @@
       "channel_audit": "",
       "source_label": "",
       "source_note": "",
-      "status": "PARTIAL",
+      "status": "PENDING",
       "dishes": [],
       "menu_date": null,
       "source_url": "https://www.instagram.com/daeun_bsang/",
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [
         {
@@ -527,15 +456,15 @@
           "branch_filtered_count": 1,
           "post_count": 6,
           "latest_published_at": "2026-12-31T10:01:48+09:00",
-          "has_today_post": true
+          "has_today_post": false
         }
       ],
       "notice_image": {
-        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/972865426_17918119506480400_4215355586296925951_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzIxMzA4NjE5MjM2NTM0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=1Y0vnAhSoEkQ7kNvwGJPSeJ&_nc_oc=Adpp0KDwHlTFokOHUfrXpvis9S6GP9NgYIrCADfRQQhbVkmB9gRsmSmYOiKNY1DSUwY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=d5cZbdUBql8a3K9wUMNF_Q&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQa9TJA4fFKFN4sWEn8hjOvGKi9Rf6BuM3KausN3_lQ4dw&oe=6B3B9BC2",
+        "image_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/972865426_17918119506480400_4215355586296925951_n.heic?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzIxMzA4NjE5MjM2NTM0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlFPZXUifQ%3D%3D&_nc_ohc=1Y0vnAhSoEkQ7kNvwEfwv0Y&_nc_oc=Adpee7FkEvBJTElYCsC_1rMeGQPew9d3lCqHpQ0WTmGdTqDDi2o4ekxY6TLYrWRQGCg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=_D1QEeZdN1OZDzET8nEKyQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbjP3q5Z6c59IBd7gYALP6CO6-Fb4H0dcBolrqKRHuCyg&oe=6B3CED42",
         "source_url": "https://www.instagram.com/p/DhjbulTH1z_/",
         "published_at": "2026-12-30T10:06:25+09:00"
       },
-      "menu_summary": "오늘 게시물은 있으나 메뉴 텍스트·날짜 확인이 필요합니다"
+      "menu_summary": "오늘 날짜의 메뉴 공지가 아직 확인되지 않았습니다"
     },
     {
       "id": "tax-office-cafeteria",
@@ -565,7 +494,7 @@
       "source_url": null,
       "published_at": null,
       "image_url": null,
-      "checked_at": "2026-12-31T13:25:40.217000+09:00",
+      "checked_at": "2027-01-01T12:26:48.533100+09:00",
       "collected_at": null,
       "source_checks": [],
       "menu_summary": "당일 메뉴 공개 채널 확인 필요"
@@ -573,6 +502,6 @@
   ],
   "summary": {
     "total": 11,
-    "ready": 4
+    "ready": 0
   }
 }
